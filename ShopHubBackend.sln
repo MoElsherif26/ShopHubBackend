@@ -1,0 +1,44 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShopHubBackend.Infrastructure", "ShopHubBackend.Infrastructure\ShopHubBackend.Infrastructure.csproj", "{5480F224-623D-4922-BCF5-79BEA695EB2A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShopHubBackend.Core", "ShopHubBackend.Core\ShopHubBackend.Core.csproj", "{04EF4734-39E9-48A1-AAFD-764B95BFD081}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShopHubBackend.API", "ShopHubBackend.API\ShopHubBackend.API.csproj", "{1CC3C048-50AC-4E93-9722-4066272B5205}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5480F224-623D-4922-BCF5-79BEA695EB2A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5480F224-623D-4922-BCF5-79BEA695EB2A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5480F224-623D-4922-BCF5-79BEA695EB2A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5480F224-623D-4922-BCF5-79BEA695EB2A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{04EF4734-39E9-48A1-AAFD-764B95BFD081}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04EF4734-39E9-48A1-AAFD-764B95BFD081}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04EF4734-39E9-48A1-AAFD-764B95BFD081}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04EF4734-39E9-48A1-AAFD-764B95BFD081}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1CC3C048-50AC-4E93-9722-4066272B5205}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1CC3C048-50AC-4E93-9722-4066272B5205}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1CC3C048-50AC-4E93-9722-4066272B5205}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1CC3C048-50AC-4E93-9722-4066272B5205}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{5480F224-623D-4922-BCF5-79BEA695EB2A} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{04EF4734-39E9-48A1-AAFD-764B95BFD081} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{1CC3C048-50AC-4E93-9722-4066272B5205} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E6374179-A3A6-4A3F-B7E8-FC9C8FAAE6D0}
+	EndGlobalSection
+EndGlobal

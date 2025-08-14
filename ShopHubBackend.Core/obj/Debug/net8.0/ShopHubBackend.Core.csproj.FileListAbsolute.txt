@@ -1,0 +1,11 @@
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Core\bin\Debug\net8.0\ShopHubBackend.Core.deps.json
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Core\bin\Debug\net8.0\ShopHubBackend.Core.dll
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Core\bin\Debug\net8.0\ShopHubBackend.Core.pdb
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Core\obj\Debug\net8.0\ShopHubBackend.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Core\obj\Debug\net8.0\ShopHubBackend.Core.AssemblyInfoInputs.cache
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Core\obj\Debug\net8.0\ShopHubBackend.Core.AssemblyInfo.cs
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Core\obj\Debug\net8.0\ShopHubBackend.Core.csproj.CoreCompileInputs.cache
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Core\obj\Debug\net8.0\ShopHubBackend.Core.dll
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Core\obj\Debug\net8.0\refint\ShopHubBackend.Core.dll
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Core\obj\Debug\net8.0\ShopHubBackend.Core.pdb
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Core\obj\Debug\net8.0\ref\ShopHubBackend.Core.dll

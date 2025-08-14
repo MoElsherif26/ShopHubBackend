@@ -1,0 +1,17 @@
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Infrastructure\bin\Debug\net8.0\ShopHubBackend.Infrastructure.deps.json
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Infrastructure\bin\Debug\net8.0\ShopHubBackend.Infrastructure.runtimeconfig.json
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Infrastructure\bin\Debug\net8.0\ShopHubBackend.Infrastructure.dll
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Infrastructure\bin\Debug\net8.0\ShopHubBackend.Infrastructure.pdb
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Infrastructure\bin\Debug\net8.0\ShopHubBackend.Core.dll
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Infrastructure\bin\Debug\net8.0\ShopHubBackend.Core.pdb
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Infrastructure\obj\Debug\net8.0\ShopHubBackend.Infrastructure.csproj.AssemblyReference.cache
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Infrastructure\obj\Debug\net8.0\ShopHubBackend.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Infrastructure\obj\Debug\net8.0\ShopHubBackend.Infrastructure.AssemblyInfoInputs.cache
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Infrastructure\obj\Debug\net8.0\ShopHubBackend.Infrastructure.AssemblyInfo.cs
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Infrastructure\obj\Debug\net8.0\ShopHubBackend.Infrastructure.csproj.CoreCompileInputs.cache
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Infrastructure\obj\Debug\net8.0\ShopHubB.AE698036.Up2Date
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Infrastructure\obj\Debug\net8.0\ShopHubBackend.Infrastructure.dll
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Infrastructure\obj\Debug\net8.0\refint\ShopHubBackend.Infrastructure.dll
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Infrastructure\obj\Debug\net8.0\ShopHubBackend.Infrastructure.pdb
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Infrastructure\obj\Debug\net8.0\ShopHubBackend.Infrastructure.genruntimeconfig.cache
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Infrastructure\obj\Debug\net8.0\ref\ShopHubBackend.Infrastructure.dll
