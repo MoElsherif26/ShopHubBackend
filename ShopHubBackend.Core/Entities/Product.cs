@@ -4,7 +4,8 @@
     {
         public string Name { get; set; } = string.Empty;
         public string Description { get; set; } = string.Empty;
-        public decimal Price { get; set; } = 0;
+        public decimal OldPrice { get; set; } = 0;
+        public decimal NewPrice { get; set; } = 0;
         public int CategoryId { get; set; } = 0;
         public virtual Category Category { get; set; } = default!;
 

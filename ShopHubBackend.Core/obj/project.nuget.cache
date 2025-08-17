@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "ixdUkGdoXOg=",
+  "dgSpecHash": "Gz0HOs/Hi/I=",
   "success": true,
   "projectFilePath": "D:\\MoElsherif\\PERSONAL\\Projects\\ShopHub\\ShopHubBackend\\ShopHubBackend.Core\\ShopHubBackend.Core.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\AGi\\.nuget\\packages\\microsoft.aspnetcore.http.features\\5.0.17\\microsoft.aspnetcore.http.features.5.0.17.nupkg.sha512",
+    "C:\\Users\\AGi\\.nuget\\packages\\microsoft.extensions.features\\8.0.19\\microsoft.extensions.features.8.0.19.nupkg.sha512",
+    "C:\\Users\\AGi\\.nuget\\packages\\microsoft.extensions.primitives\\5.0.1\\microsoft.extensions.primitives.5.0.1.nupkg.sha512",
+    "C:\\Users\\AGi\\.nuget\\packages\\system.io.pipelines\\5.0.2\\system.io.pipelines.5.0.2.nupkg.sha512"
+  ],
   "logs": []
 }

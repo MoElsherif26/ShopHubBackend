@@ -3,7 +3,6 @@ using ShopHubBackend.Core.Interfaces;
 using Microsoft.AspNetCore.Mvc;
 using ShopHubBackend.Core.DTOs;
 using ShopHubBackend.API.Helper;
-using ShopHubBackend.Core.Entities;
 
 namespace ShopHubBackend.API.Controllers
 {
@@ -43,5 +42,18 @@ namespace ShopHubBackend.API.Controllers
             }
         }
 
+        [HttpPost("add")]
+        public async Task<IActionResult> AddProduct([FromForm] AddProductDTO addProductDTO)
+        {
+            try
+            {
+                await _unitOfWork.ProductRepository.AddAsync(addProductDTO);
+                return Ok(new ResponseAPI(200, "Product added successfully"));
+            }
+            catch
+            {
+                return BadRequest(new ResponseAPI(400, "Error adding product"));
+            }
+        }
     }
 }

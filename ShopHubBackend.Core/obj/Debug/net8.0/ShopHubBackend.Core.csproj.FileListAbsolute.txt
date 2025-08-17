@@ -9,3 +9,5 @@ D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Core\obj\D
 D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Core\obj\Debug\net8.0\refint\ShopHubBackend.Core.dll
 D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Core\obj\Debug\net8.0\ShopHubBackend.Core.pdb
 D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Core\obj\Debug\net8.0\ref\ShopHubBackend.Core.dll
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Core\obj\Debug\net8.0\ShopHubBackend.Core.csproj.AssemblyReference.cache
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.Core\obj\Debug\net8.0\ShopHubBackend.Core.sourcelink.json

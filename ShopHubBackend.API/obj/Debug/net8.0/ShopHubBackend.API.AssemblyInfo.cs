@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ShopHubBackend.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+53e495278438e2cd32ef773a952dd73d9d474e68")]
 [assembly: System.Reflection.AssemblyProductAttribute("ShopHubBackend.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ShopHubBackend.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

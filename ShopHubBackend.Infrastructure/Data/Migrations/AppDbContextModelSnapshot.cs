@@ -127,7 +127,10 @@ namespace ShopHubBackend.Infrastructure.Data.Migrations
                         .HasMaxLength(250)
                         .HasColumnType("nvarchar(250)");
 
-                    b.Property<decimal>("Price")
+                    b.Property<decimal>("NewPrice")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<decimal>("OldPrice")
                         .HasColumnType("decimal(18,2)");
 
                     b.HasKey("Id");
@@ -143,7 +146,8 @@ namespace ShopHubBackend.Infrastructure.Data.Migrations
                             CategoryId = 1,
                             Description = "Laptop description",
                             Name = "Laptop",
-                            Price = 1000m
+                            NewPrice = 1000m,
+                            OldPrice = 1000m
                         },
                         new
                         {
@@ -151,7 +155,8 @@ namespace ShopHubBackend.Infrastructure.Data.Migrations
                             CategoryId = 2,
                             Description = "Phone description",
                             Name = "Phone",
-                            Price = 500m
+                            NewPrice = 500m,
+                            OldPrice = 500m
                         },
                         new
                         {
@@ -159,7 +164,8 @@ namespace ShopHubBackend.Infrastructure.Data.Migrations
                             CategoryId = 3,
                             Description = "Tablet description",
                             Name = "Tablet",
-                            Price = 300m
+                            NewPrice = 300m,
+                            OldPrice = 300m
                         });
                 });
 

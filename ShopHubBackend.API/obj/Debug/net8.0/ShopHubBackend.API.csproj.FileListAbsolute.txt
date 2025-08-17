@@ -149,3 +149,6 @@ D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.API\obj\De
 D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.API\obj\Debug\net8.0\ShopHubBackend.API.genruntimeconfig.cache
 D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.API\obj\Debug\net8.0\ref\ShopHubBackend.API.dll
 D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.API\bin\Debug\net8.0\AutoMapper.dll
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.API\obj\Debug\net8.0\ShopHubBackend.API.sourcelink.json
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.API\bin\Debug\net8.0\Microsoft.Extensions.Features.dll
+D:\MoElsherif\PERSONAL\Projects\ShopHub\ShopHubBackend\ShopHubBackend.API\bin\Debug\net8.0\ShopHubBackend.API.staticwebassets.runtime.json

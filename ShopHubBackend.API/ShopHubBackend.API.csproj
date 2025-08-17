@@ -19,4 +19,8 @@
     <ProjectReference Include="..\ShopHubBackend.Infrastructure\ShopHubBackend.Infrastructure.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="wwwroot\" />
+  </ItemGroup>
+
 </Project>
